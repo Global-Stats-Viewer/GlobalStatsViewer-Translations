@@ -8,5 +8,6 @@
   "subdivision-placeholder": "Select a subdivision",
   "subdivisions-loading": "Loading subdivisions...",
   "subdivisions-search-placeholder": "Search subdivision by name",
-  "subdivisions-empty": "No subdivisions found."
+  "subdivisions-empty": "No subdivisions found.",
+  "territory-tag": "Territory"
 }
